@@ -1,0 +1,35 @@
+{
+  "name": "docker-fake-server",
+  "version": "1.0.0",
+  "description": "Source : https://www.browserstack.com/guide/nodejs-mock-server-setup",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "docs": "jsdoc -c jsdoc.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oryam/docker-fake-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oryam/docker-fake-server/issues"
+  },
+  "homepage": "https://github.com/oryam/docker-fake-server#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "faker": "^5.5.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "docdash": "^2.0.2",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "jest": "^30.2.0",
+    "jsdoc": "^4.0.5",
+    "jsdoc-to-markdown": "^9.1.3"
+  }
+}
